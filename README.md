@@ -24,7 +24,7 @@ oc get pod <pod-name> -o yaml | grep -i scc
 - Update the Deployment to reference serviceAccountName: middleware-sa.
 - For stricter production governance, replace anyuid with a scoped custom SCC (03-custom-scc/scc-middleware.yaml) that blocks privileged mode and limits Linux capabilities.
 
-##Repository Structure
+## Repository Structure
 - 01-broken/ — Deployment reproducing the SCC rejection.
 - 02-fix-sa-scc/ — Dedicated ServiceAccount, updated Deployment, and apply/verify script.
 - 03-custom-scc/ — Least-privilege custom SCC alternative for production.
